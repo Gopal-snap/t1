@@ -1,0 +1,1 @@
+{\n  "name": "oauth-app",\n  "version": "1.0.0",\n  "description": "A Node.js/Express application for GitHub OAuth",\n  "main": "server.js",\n  "scripts": {\n    "start": "node server.js"\n  },\n  "dependencies": {\n    "express": "^4.17.1",\n    "dotenv": "^10.0.0",\n    "passport": "^0.4.1",\n    "passport-github": "^1.1.0"\n  }\n}
